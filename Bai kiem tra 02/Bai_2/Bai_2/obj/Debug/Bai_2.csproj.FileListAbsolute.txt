@@ -1,0 +1,9 @@
+C:\Users\baogi\OneDrive\Máy tính\Bai kiem tra 02\Bai_2\Bai_2\obj\Debug\Bai_2.csproj.AssemblyReference.cache
+C:\Users\baogi\OneDrive\Máy tính\Bai kiem tra 02\Bai_2\Bai_2\obj\Debug\Bai_2.Properties.Resources.resources
+C:\Users\baogi\OneDrive\Máy tính\Bai kiem tra 02\Bai_2\Bai_2\obj\Debug\Bai_2.csproj.GenerateResource.cache
+C:\Users\baogi\OneDrive\Máy tính\Bai kiem tra 02\Bai_2\Bai_2\obj\Debug\Bai_2.csproj.CoreCompileInputs.cache
+C:\Users\baogi\OneDrive\Máy tính\Bai kiem tra 02\Bai_2\Bai_2\bin\Debug\Bai_2.exe.config
+C:\Users\baogi\OneDrive\Máy tính\Bai kiem tra 02\Bai_2\Bai_2\bin\Debug\Bai_2.exe
+C:\Users\baogi\OneDrive\Máy tính\Bai kiem tra 02\Bai_2\Bai_2\bin\Debug\Bai_2.pdb
+C:\Users\baogi\OneDrive\Máy tính\Bai kiem tra 02\Bai_2\Bai_2\obj\Debug\Bai_2.exe
+C:\Users\baogi\OneDrive\Máy tính\Bai kiem tra 02\Bai_2\Bai_2\obj\Debug\Bai_2.pdb
